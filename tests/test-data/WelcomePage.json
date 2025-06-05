@@ -1,0 +1,3 @@
+{
+  "followers": "//div[@class='followers']/article//h4"
+}
